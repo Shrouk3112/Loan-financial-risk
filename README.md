@@ -2,7 +2,7 @@
 
 
 
-!\[Dashboard](Dashboard\_Screenshot/Image1.png)
+![Dashboard](Dashboard\_Screenshot/Image1.png)
 
 
 
@@ -144,7 +144,7 @@ Loan\\\\\\\_Risk/
 
 
 
-!\[Dashboard](Dashboard\_Screenshot/Image1.png)
+![Dashboard](Dashboard\_Screenshot/Image1.png)
 
 
 
@@ -152,7 +152,7 @@ Loan\\\\\\\_Risk/
 
 
 
-!\[Key Insights](Dashboard\_Screenshot/Image2.png)
+![Key Insights](Dashboard\_Screenshot/Image2.png)
 
 
 
